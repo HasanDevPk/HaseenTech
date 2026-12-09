@@ -1,0 +1,11 @@
+{
+  "name": "haseentech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HaseenTech — Independent Digital Studio Website (Static HTML, CSS & Vanilla JavaScript)",
+  "scripts": {
+    "start": "node scripts/dev-server.js",
+    "dev": "node scripts/dev-server.js",
+    "test": "node scripts/verify-static-site.js"
+  }
+}

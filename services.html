@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services &amp; Capabilities — HaseenTech | Digital Solutions Studio</title>
+  <meta name="description" content="Explore HaseenTech's full service architecture: Custom Web Development, AI Chatbots &amp; Agents, WhatsApp Automation, WooCommerce Stores, and Technical SEO.">
+  <link rel="icon" type="image/png" href="assets/brand/logo.png">
+  <link rel="apple-touch-icon" href="assets/brand/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="theme-obsidian">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html"
+   aria-label="HaseenTech Home"
+   style="display:inline-flex; align-items:center; gap:10px; text-decoration:none; white-space:nowrap;">
+
+    <img
+        src="assets/brand/logo.png"
+        alt="HaseenTech Logo"
+        style="display:block; width:42px; height:42px; object-fit:contain; flex-shrink:0;"
+    >
+
+    <span style="display:inline; margin:0; padding:0; font-family:'Space Grotesk',sans-serif; font-size:25px; font-weight:700; line-height:1; letter-spacing:-1px;">
+        <span style="color:#F4EFEA;">Haseen</span><span style="color:#FF6B35;">Tech</span>
+    </span>
+
+</a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="portfolio.html" class="nav-link">Work</a></li>
+          <li class="nav-item-dropdown">
+            <a href="services.html" class="nav-link dropdown-trigger active" aria-haspopup="true" aria-expanded="false" aria-current="page">
+              Services
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+            <div class="dropdown-menu" role="menu">
+              <a href="services.html" class="dropdown-item active" role="menuitem" style="font-weight: 600; color: var(--color-orange); border-bottom: 1px solid var(--color-border); padding-bottom: 0.5rem; margin-bottom: 0.25rem;" aria-current="page">All Services Overview ↗</a>
+              <a href="services/service-wordpress.html" class="dropdown-item" role="menuitem">WordPress Development</a>
+              <a href="services/service-woocommerce.html" class="dropdown-item" role="menuitem">WooCommerce Stores</a>
+              <a href="services/service-custom-web.html" class="dropdown-item" role="menuitem">Custom Web Development</a>
+              <a href="services/service-ai-chatbots.html" class="dropdown-item" role="menuitem">AI Chatbots &amp; Agents</a>
+              <a href="services/service-whatsapp-automation.html" class="dropdown-item" role="menuitem">WhatsApp &amp; Automations</a>
+              <a href="services/service-landing-pages.html" class="dropdown-item" role="menuitem">Landing Pages</a>
+              <a href="services/service-redesign.html" class="dropdown-item" role="menuitem">Website Redesign</a>
+              <a href="services/service-maintenance.html" class="dropdown-item" role="menuitem">Maintenance &amp; Support</a>
+              <a href="services/service-seo-speed.html" class="dropdown-item" role="menuitem">SEO &amp; Speed Optimization</a>
+            </div>
+          </li>
+          <li><a href="about.html" class="nav-link">Studio</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-indicator-header">
+          <span class="pill-badge"><span class="pulse-dot"></span> Available Q4/2026</span>
+        </div>
+        <a href="contact.html" class="btn btn-primary btn-sm">Start a Project ↗</a>
+        <button id="menu-toggle" class="mobile-toggle-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <a href="index.html"
+   aria-label="HaseenTech Home"
+   style="display:inline-flex; align-items:center; gap:10px; text-decoration:none; white-space:nowrap;">
+
+    <img
+        src="assets/brand/logo.png"
+        alt="HaseenTech Logo"
+        style="display:block; width:42px; height:42px; object-fit:contain; flex-shrink:0;"
+    >
+
+    <span style="display:inline; margin:0; padding:0; font-family:'Space Grotesk',sans-serif; font-size:25px; font-weight:700; line-height:1; letter-spacing:-1px;">
+        <span style="color:#F4EFEA;">Haseen</span><span style="color:#FF6B35;">Tech</span>
+    </span>
+
+</a>
+      <button id="menu-close" class="mobile-toggle-btn" aria-label="Close Navigation Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <ul class="drawer-nav-list">
+      <li><a href="index.html" class="drawer-link">Home</a></li>
+      <li><a href="portfolio.html" class="drawer-link">Selected Work</a></li>
+      <li>
+        <a href="services.html" class="drawer-link active" aria-current="page">Services Overview</a>
+        <div class="drawer-submenu">
+          <a href="services.html" class="drawer-sublink active" style="color: var(--color-orange); font-weight: 600;" aria-current="page">All Capabilities Overview ↗</a>
+          <a href="services/service-wordpress.html" class="drawer-sublink">WordPress Development</a>
+          <a href="services/service-woocommerce.html" class="drawer-sublink">WooCommerce Stores</a>
+          <a href="services/service-custom-web.html" class="drawer-sublink">Custom Web Development</a>
+          <a href="services/service-ai-chatbots.html" class="drawer-sublink">AI Chatbots &amp; Agents</a>
+          <a href="services/service-whatsapp-automation.html" class="drawer-sublink">WhatsApp &amp; Automations</a>
+          <a href="services/service-landing-pages.html" class="drawer-sublink">Landing Pages</a>
+          <a href="services/service-redesign.html" class="drawer-sublink">Website Redesign</a>
+          <a href="services/service-maintenance.html" class="drawer-sublink">Maintenance &amp; Bug Fixes</a>
+          <a href="services/service-seo-speed.html" class="drawer-sublink">SEO &amp; Speed Optimization</a>
+        </div>
+      </li>
+      <li><a href="about.html" class="drawer-link">Studio &amp; Founder</a></li>
+      <li><a href="pricing.html" class="drawer-link">Packages &amp; Pricing</a></li>
+      <li><a href="contact.html" class="drawer-link">Contact &amp; Inquiries</a></li>
+    </ul>
+    <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border);">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%;">Start a Project ↗</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Hero Banner -->
+    <section class="page-hero-obsidian">
+      <div class="container page-hero-inner">
+        <span class="micro-label micro-label-orange">// FULL DIGITAL SOLUTIONS STUDIO</span>
+        <h1 class="page-hero-title">Beyond Websites. Built for What's Next.</h1>
+        <p class="page-hero-sub">
+          We design and develop digital experiences, custom web solutions, and intelligent automations that help businesses work smarter and grow online. Organized across four core engineering pillars.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Categories Breakdown -->
+    <section class="section-pad" style="background: var(--color-obsidian);">
+      <div class="container" style="display: flex; flex-direction: column; gap: 4rem;">
+
+        <!-- ============================================================
+             CATEGORY A: WEBSITE DESIGN & DEVELOPMENT
+             ============================================================ -->
+        <div class="service-category-block">
+          <div style="border-left: 3px solid var(--color-orange); padding-left: 1.25rem; margin-bottom: 2rem;">
+            <span class="micro-label micro-label-orange">// CATEGORY A</span>
+            <h2 style="font-size: var(--fs-2xl); color: var(--color-warm-white); margin-top: 0.25rem;">Website Design &amp; Development</h2>
+            <p style="font-size: var(--fs-sm); color: var(--text-secondary); max-width: 720px; margin-top: 0.5rem;">
+              Engineered web architectures from high-converting landing pages to bespoke full-stack applications. Clean semantic markup, zero bloated themes, and full responsive precision.
+            </p>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.5rem;">
+            <!-- Service 1: WordPress Development -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="tag-badge">CMS Architecture</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">WordPress Development</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  Tailored corporate and business websites with intuitive Gutenberg/Elementor controls, custom post types, and zero unnecessary plugin clutter.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 50,000 / $399
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-wordpress.html" class="btn btn-ghost btn-sm">Explore Details ↗</a>
+                <a href="contact.html?service=wordpress" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+
+            <!-- Service 2: Custom Web Development -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; border-color: rgba(255, 107, 53, 0.4);">
+              <div>
+                <span class="tag-badge tag-badge-orange">Bespoke Engineering</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">Custom Web Applications</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  When templates hit a ceiling: bespoke portals, calculation tools, dashboards, and custom backend API integrations engineered from scratch.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 150,000 / $1,200
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-custom-web.html" class="btn btn-ghost btn-sm">Explore Details ↗</a>
+                <a href="contact.html?service=custom-web" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+
+            <!-- Service 3: Landing Pages & Redesign -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="tag-badge">Conversion &amp; Revamp</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">Landing Pages &amp; Redesigns</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  Focused ad landing pages built for instant conversions, and complete legacy website overhauls with strict SEO URL preservation.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 25,000 (Landing) &middot; PKR 40,000 (Redesign) / $199 &middot; $299
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-landing-pages.html" class="btn btn-ghost btn-sm">Landing Pages ↗</a>
+                <a href="services/service-redesign.html" class="btn btn-ghost btn-sm">Redesign ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================================================
+             CATEGORY B: AI, CHATBOTS & AUTOMATION
+             ============================================================ -->
+        <div class="service-category-block">
+          <div style="border-left: 3px solid var(--color-orange); padding-left: 1.25rem; margin-bottom: 2rem;">
+            <span class="micro-label micro-label-orange">// CATEGORY B</span>
+            <h2 style="font-size: var(--fs-2xl); color: var(--color-warm-white); margin-top: 0.25rem;">AI, Chatbots &amp; Business Automation</h2>
+            <p style="font-size: var(--fs-sm); color: var(--text-secondary); max-width: 720px; margin-top: 0.5rem;">
+              Pragmatic artificial intelligence and messaging automation designed to save operational hours. We clearly distinguish predictable rule-based chatbots from autonomous, document-trained AI agents.
+            </p>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.5rem;">
+            <!-- Service 1: WhatsApp Chatbots -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="tag-badge">Official Cloud API</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">WhatsApp Chatbot Solutions</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  Rule-based button menus, instant lead qualification, automated product catalog replies, and seamless human handover via WhatsApp Business API.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 45,000 / $349
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-whatsapp-automation.html" class="btn btn-ghost btn-sm">Explore Details ↗</a>
+                <a href="contact.html?service=whatsapp-chatbot" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+
+            <!-- Service 2: AI Chatbots & Knowledge Assistants -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="tag-badge tag-badge-orange">RAG Architecture</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">AI Knowledge Assistants</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  Web-embedded chatbots trained strictly on your business documentation, PDFs, and policies. Guaranteed zero hallucination parameters.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 75,000 / $499
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-ai-chatbots.html" class="btn btn-ghost btn-sm">Explore Details ↗</a>
+                <a href="contact.html?service=ai-chatbots" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+
+            <!-- Service 3: Custom AI Agents & Automations -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="tag-badge">Autonomous Workflows</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">Custom AI Agents &amp; Workflows</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  Tool-executing AI agents connecting directly to CRM APIs, automated Google Sheet pipelines, Zapier/Make webhooks, and multi-step data routing.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 50,000 (Workflows) &middot; PKR 150,000 (Agents) / $399 &middot; $999
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-ai-chatbots.html" class="btn btn-ghost btn-sm">AI Agents ↗</a>
+                <a href="contact.html?service=automation" class="btn btn-primary btn-sm">Automate</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============================================================
+             CATEGORY C: E-COMMERCE & BUSINESS INTEGRATIONS
+             ============================================================ -->
+        <div class="service-category-block">
+          <div style="border-left: 3px solid var(--color-orange); padding-left: 1.25rem; margin-bottom: 2rem;">
+            <span class="micro-label micro-label-orange">// CATEGORY C</span>
+            <h2 style="font-size: var(--fs-2xl); color: var(--color-warm-white); margin-top: 0.25rem;">E-Commerce &amp; Business Integrations</h2>
+            <p style="font-size: var(--fs-sm); color: var(--text-secondary); max-width: 720px; margin-top: 0.5rem;">
+              Complete digital storefront architecture. We manage catalog structure, international payment gateways, shipping calculation rules, and automated fulfillment workflows.
+            </p>
+          </div>
+
+          <article class="spotlight-project-card" style="margin-bottom: 0;">
+            <div class="spotlight-info" style="padding: 2.5rem;">
+              <div class="spotlight-tags">
+                <span class="tag-badge tag-badge-orange">E-COMMERCE SPECIALIZATION</span>
+                <span class="tag-badge">WooCommerce &amp; Custom Gateways</span>
+              </div>
+              <h3 style="font-size: var(--fs-2xl); color: var(--color-warm-white);">Full-Funnel Online Storefronts</h3>
+              <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.65;">
+                From product variation setups and automated inventory sync to custom Stripe, PayPal, and regional bank integrations. Engineered for friction-free checkout and high average order values.
+              </p>
+              <ul class="tier-features-list" style="margin-bottom: 1.25rem;">
+                <li class="tier-feature-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Multi-currency display with regional tax calculation</span>
+                </li>
+                <li class="tier-feature-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Automated invoice generation &amp; WhatsApp order notifications</span>
+                </li>
+                <li class="tier-feature-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>High-speed checkout flow tested under mobile conditions</span>
+                </li>
+              </ul>
+              <div style="font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange); margin-bottom: 1.25rem;">
+                Starting at: PKR 90,000 / $699 &middot; Custom Add-ons: PKR 25,000 / $199
+              </div>
+              <div style="display: flex; gap: 1rem; align-items: center;">
+                <a href="services/service-woocommerce.html" class="btn btn-primary btn-sm">Explore E-Commerce Architecture ↗</a>
+                <a href="contact.html?service=woocommerce" class="btn btn-ghost btn-sm">Inquire for Store</a>
+              </div>
+            </div>
+            <div class="spotlight-preview-wrap">
+              <img src="assets/portfolio/giftspak.png" alt="WooCommerce Store Case Example" class="spotlight-preview-img" width="800" height="500">
+            </div>
+          </article>
+        </div>
+
+        <!-- ============================================================
+             CATEGORY D: SEO & WEBSITE OPTIMIZATION
+             ============================================================ -->
+        <div class="service-category-block">
+          <div style="border-left: 3px solid var(--color-orange); padding-left: 1.25rem; margin-bottom: 2rem;">
+            <span class="micro-label micro-label-orange">// CATEGORY D</span>
+            <h2 style="font-size: var(--fs-2xl); color: var(--color-warm-white); margin-top: 0.25rem;">SEO &amp; Website Performance Optimization</h2>
+            <p style="font-size: var(--fs-sm); color: var(--text-secondary); max-width: 720px; margin-top: 0.5rem;">
+              Measurable technical fundamentals. We do not make fraudulent guarantees of #1 Google rankings; we fix actual technical crawl bottlenecks, compress assets, and maintain server reliability.
+            </p>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.5rem;">
+            <!-- Service 1: Speed Optimization -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="tag-badge">Core Web Vitals</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">Speed &amp; Vitals Optimization</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  LCP, INP, and CLS tuning. WebP conversion, CSS render-blocking reduction, server caching rules, and asset minification.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 15,000 / $129 (One-Time)
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-seo-speed.html" class="btn btn-ghost btn-sm">Explore Details ↗</a>
+                <a href="contact.html?service=seo-speed" class="btn btn-primary btn-sm">Optimize Site</a>
+              </div>
+            </div>
+
+            <!-- Service 2: Technical & On-Page SEO -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="tag-badge">Organic Architecture</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">Technical &amp; On-Page SEO</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  XML sitemaps, robots.txt directives, Schema.org structured data, canonical tags, heading structure, and meta tags hygiene.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 25,000 / $199 per month
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-seo-speed.html" class="btn btn-ghost btn-sm">Explore SEO ↗</a>
+                <a href="contact.html?service=seo-speed" class="btn btn-primary btn-sm">Request Audit</a>
+              </div>
+            </div>
+
+            <!-- Service 3: Monthly Maintenance Retainer -->
+            <div class="project-card-editorial" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+              <div>
+                <span class="tag-badge tag-badge-orange">Peace of Mind</span>
+                <h3 style="font-size: var(--fs-xl); color: var(--color-warm-white); margin-top: 0.75rem;">Maintenance &amp; Support Retainer</h3>
+                <p style="font-size: var(--fs-sm); color: var(--text-secondary); line-height: 1.6; margin-top: 0.5rem;">
+                  Weekly core/plugin updates, automated cloud backups, 24/7 uptime monitoring, security patching, and dedicated developer support hours.
+                </p>
+                <div style="margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-orange);">
+                  Starting at: PKR 10,000 / $79 per month
+                </div>
+              </div>
+              <div style="margin-top: 1.5rem; display: flex; gap: 0.75rem;">
+                <a href="services/service-maintenance.html" class="btn btn-ghost btn-sm">Explore Retainers ↗</a>
+                <a href="contact.html?service=maintenance" class="btn btn-primary btn-sm">Get Covered</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Closing Consultation Strip -->
+    <section class="section-pad" style="background: var(--color-charcoal); border-top: 1px solid var(--color-border); text-align: center;">
+      <div class="container" style="max-width: 720px;">
+        <span class="micro-label micro-label-orange">// START AN ENGAGEMENT</span>
+        <h2 style="font-size: var(--fs-2xl); color: var(--color-warm-white); margin-top: 0.5rem;">Need a Tailored Digital Solution?</h2>
+        <p style="font-size: var(--fs-base); color: var(--text-secondary); line-height: 1.6; margin: 0.75rem auto 1.5rem;">
+          Whether you need a full WordPress overhaul, custom software development, or an autonomous AI WhatsApp assistant, Hasan Ismail provides direct founder scoping with honest timelines.
+        </p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="contact.html" class="btn btn-primary btn-lg">Submit Project Brief ↗</a>
+          <a href="pricing.html" class="btn btn-ghost btn-lg">View Country Pricing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Column 1: Brand -->
+        <div class="footer-col-brand">
+          <a href="index.html"
+   aria-label="HaseenTech Home"
+   style="display:inline-flex; align-items:center; gap:10px; text-decoration:none; white-space:nowrap;">
+
+    <img
+        src="assets/brand/logo.png"
+        alt="HaseenTech Logo"
+        style="display:block; width:42px; height:42px; object-fit:contain; flex-shrink:0;"
+    >
+
+    <span style="display:inline; margin:0; padding:0; font-family:'Space Grotesk',sans-serif; font-size:25px; font-weight:700; line-height:1; letter-spacing:-1px;">
+        <span style="color:#F4EFEA;">Haseen</span><span style="color:#FF6B35;">Tech</span>
+    </span>
+
+</a>
+          <p class="footer-brand-desc">
+            Independent creative technology studio founded by Hasan Ismail. Delivering modern, high-performance web engineering for ambitious international businesses.
+          </p>
+          <div class="footer-brand-meta" style="font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-muted);">
+            Karachi, Pakistan &middot; Remote Worldwide
+          </div>
+          <div class="status-indicator-footer" style="display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 0.25rem;">
+            <span class="pulse-dot"></span>
+            <span style="font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--color-muted);">Active Studio Status</span>
+          </div>
+        </div>
+
+        <!-- Column 2: Services -->
+        <div class="footer-col-services">
+          <h4 class="footer-col-title">Services</h4>
+          <ul class="footer-links-list">
+            <li><a href="services.html" class="footer-link">Web Design &amp; Development</a></li>
+            <li><a href="services/service-custom-web.html" class="footer-link">Custom Web Development</a></li>
+            <li><a href="services/service-wordpress.html" class="footer-link">WordPress &amp; WooCommerce</a></li>
+            <li><a href="services/service-ai-chatbots.html" class="footer-link">AI Chatbots &amp; Agents</a></li>
+            <li><a href="services/service-whatsapp-automation.html" class="footer-link">WhatsApp Automation</a></li>
+            <li><a href="services/service-seo-speed.html" class="footer-link">SEO &amp; Performance</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Company -->
+        <div class="footer-col-company">
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links-list">
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="portfolio.html" class="footer-link">Portfolio</a></li>
+            <li><a href="pricing.html" class="footer-link">Pricing</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact -->
+        <div class="footer-col-contact">
+          <h4 class="footer-col-title">Contact</h4>
+          <ul class="footer-links-list">
+            <li><a href="mailto:hello@haseentech.com" class="footer-link">hello@haseentech.com</a></li>
+            <li><span style="font-size: var(--fs-sm); color: var(--text-secondary);">Direct WhatsApp upon project brief</span></li>
+            <li style="margin-top: 0.75rem;">
+              <a href="contact.html" class="btn btn-secondary btn-sm" style="display: inline-flex;">Start a Project ↗</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div>
+          &copy; <span id="current-year">2026</span> HaseenTech. All rights reserved. Founded by Hasan Ismail.
+        </div>
+        <div class="footer-legal-links">
+          <a href="privacy.html" class="footer-link">Privacy Policy</a>
+          <a href="terms.html" class="footer-link">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
