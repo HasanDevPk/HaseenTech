@@ -400,10 +400,68 @@
     });
   }
 
+
+  /* ------------------------------------------------------------------------
+     Theme preference and accessible header controls
+     ------------------------------------------------------------------------ */
+  function initThemeSwitcher() {
+    const root = document.documentElement;
+    const storageKey = 'haseentech-theme';
+    const headerActions = document.querySelector('.header-actions');
+    const drawerHeader = document.querySelector('.drawer-header');
+    if (!headerActions) return;
+
+    function currentTheme() {
+      return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    }
+    function updateControls(theme) {
+      document.querySelectorAll('.theme-toggle').forEach(button => {
+        const next = theme === 'dark' ? 'light' : 'dark';
+        button.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        button.setAttribute('title', 'Switch to ' + next + ' mode');
+        button.setAttribute('aria-pressed', String(theme === 'light'));
+      });
+    }
+    function applyTheme(theme, persist) {
+      root.classList.add('theme-transition');
+      root.setAttribute('data-theme', theme);
+      if (persist) {
+        try { window.localStorage.setItem(storageKey, theme); } catch (error) { /* Storage can be disabled. */ }
+      }
+      updateControls(theme);
+      window.setTimeout(() => root.classList.remove('theme-transition'), 260);
+    }
+    function makeButton(place) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'theme-toggle theme-toggle-' + place;
+      button.setAttribute('aria-pressed', 'false');
+      button.innerHTML = '<svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.4 15.2A8.6 8.6 0 0 1 8.8 3.6 8.7 8.7 0 1 0 20.4 15.2Z"/></svg><span class="theme-toggle-label">Theme</span>';
+      button.addEventListener('click', () => applyTheme(currentTheme() === 'dark' ? 'light' : 'dark', true));
+      return button;
+    }
+    if (!document.querySelector('.theme-toggle-desktop')) {
+      headerActions.insertBefore(makeButton('desktop'), headerActions.firstChild);
+    }
+    if (drawerHeader && !document.querySelector('.theme-toggle-mobile')) {
+      const closeButton = drawerHeader.querySelector('#menu-close, #drawer-close');
+      drawerHeader.insertBefore(makeButton('mobile'), closeButton || null);
+    }
+    updateControls(currentTheme());
+
+    const media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: light)') : null;
+    media?.addEventListener?.('change', event => {
+      let saved = null;
+      try { saved = window.localStorage.getItem(storageKey); } catch (error) { /* Ignore unavailable storage. */ }
+      if (!saved) applyTheme(event.matches ? 'light' : 'dark', false);
+    });
+  }
+
   /* ------------------------------------------------------------------------
      Initialize
      ------------------------------------------------------------------------ */
   function init() {
+    initThemeSwitcher();
     initHeaderNavigation();
     highlightActiveNavigation();
     initCopyrightYear();
