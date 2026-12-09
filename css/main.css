@@ -2053,3 +2053,5 @@ html[data-theme="light"] .form-status-box.success { color: #12683F; }
   .theme-toggle-mobile { min-width: 40px; min-height: 40px; margin-right: .35rem; }
   .theme-toggle-label { display: none; }
 }
+
+html[data-theme="light"] .btn-secondary:hover { color: var(--text-primary); }
